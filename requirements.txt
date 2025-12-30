@@ -3,3 +3,5 @@ uvicorn[standard]
 python-dotenv
 supabase==2.27.0
 psycopg2-binary
+slowapi
+pydantic
